@@ -1,0 +1,7 @@
+/* Navigation hover effect */
+.navbar .navbar-nav .nav-link:hover {
+    background-color: grey !important;
+    color: white !important;
+    border-radius: 10px !important;
+    transition: 0.3s;
+}
